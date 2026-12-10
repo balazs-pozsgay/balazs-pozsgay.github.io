@@ -11,9 +11,10 @@ These instructions apply to every page of Balázs Pozsgay's research website.
 - Provide simple text navigation at the top of every page. Welcome must always be first.
 - Navigation links must have no underlines or bold styling, including the current page.
 - Separate the top navigation from the page content with a thin horizontal black line.
-- The current navigation contains exactly Welcome and AIrepo, in that order.
-- Later, the website may have two or three special pages. Add them only when requested.
-- The initial Welcome text is "research website of Balázs Pozsgay, upcoming".
+- The current navigation contains exactly Welcome, AIrepo, and Open positions, in that order.
+- Later, the website may have further special pages. Add them only when requested.
+- The initial Welcome text is "research website of Balázs Pozsgay, upcoming". Below it, the Welcome page links to the PhD position page with the text "PhD position in physics".
+- The Open positions page lists open positions as links. Each position has its own page: the user-supplied announcement converted faithfully to HTML, with a "Download PDF" link to the original PDF, which is stored unedited in the site root.
 - The initial AIrepo text is "AIrepo for Balázs Pozsgay, upcoming".
 - Keep the implementation simple: static HTML and shared CSS, without a framework or JavaScript unless a requested feature needs it.
 
